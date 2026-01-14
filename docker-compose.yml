@@ -1,0 +1,10 @@
+services:
+  chargen-deno:
+    build: .
+    shm_size: 1G
+    volumes:
+      - ./:/app/chargen:rw,z
+    ports:
+      - 8080:8080
+      - 4444:4444
+      - 4445:4445

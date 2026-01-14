@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "prod-server": "deno run --allow-all run-server.ts",
+    "dev-server": "deno run --watch --allow-all run-server.ts",
+    "dev-client": "deno run --watch --allow-all run-mock-client.ts",
+    "test-rpc": "deno run --allow-all run-rpc-test.ts"
+  },
+  "imports": {
+    "@hono/hono": "jsr:@hono/hono@^4.7.9",
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}
